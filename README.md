@@ -1,4 +1,4 @@
-#openssl 构建方式
+# openssl 构建方式
 
 https://straysheep.dev/notes/compile-static-binaries/#openssl
 
